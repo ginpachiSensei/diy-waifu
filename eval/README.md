@@ -74,3 +74,9 @@ These cases pass because they match the documented contract, but they're worth k
 - Malformed or missing tool arguments parse to a call with `null` arguments rather than
   being dropped. `tools::run` then refuses it with "no search query given" (or similar) and
   the model is told the lookup failed.
+
+## Latency benchmark
+
+[bench_latency.rs](bench_latency.rs) times 20 replies (time to first token and total) through
+`ollama::chat_stream`. It's not part of `run.cjs` because it takes a while and depends on the
+hardware. Method and results: [docs/BENCHMARKS.md](../docs/BENCHMARKS.md).

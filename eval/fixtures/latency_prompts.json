@@ -1,0 +1,25 @@
+{
+  "about": "20 typical things people say to the companion, for the latency benchmark (eval/bench_latency.rs). Each is sent as a fresh conversation with the default persona system prompt.",
+  "prompts": [
+    "Hey, how's it going?",
+    "I just finished a long day at work, I'm so tired.",
+    "Can you tell me a fun fact about octopuses?",
+    "What should I cook for dinner tonight?",
+    "I can't focus on my code today. Any tips?",
+    "Do you think I should learn Rust or Go next?",
+    "Tell me a short joke.",
+    "I'm nervous about my exam tomorrow.",
+    "What's a good movie for a rainy evening?",
+    "I finally fixed that bug I was stuck on for two days!",
+    "How do I stop procrastinating?",
+    "Recommend a book for someone who likes science fiction.",
+    "I miss my family, they live far away.",
+    "What's the difference between a virus and a bacterium?",
+    "Give me a quick stretching routine for my desk.",
+    "Should I go for a run or take a nap?",
+    "Explain what a black hole is in simple words.",
+    "My cat knocked my coffee onto my keyboard.",
+    "What's a good name for a pet goldfish?",
+    "Good night! Talk to you tomorrow."
+  ]
+}

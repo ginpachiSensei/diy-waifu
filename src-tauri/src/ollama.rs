@@ -521,3 +521,8 @@ mod tests {
 #[cfg(test)]
 #[path = "../../eval/parsing.rs"]
 mod eval_parsing;
+
+/// Latency benchmark (eval/ at the repo root), compiled only for tests
+#[cfg(test)]
+#[path = "../../eval/bench_latency.rs"]
+mod bench_latency;
