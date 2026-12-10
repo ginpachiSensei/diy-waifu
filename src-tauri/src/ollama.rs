@@ -516,3 +516,8 @@ mod tests {
         assert_eq!(visible_stream_text("plain"), "plain");
     }
 }
+
+/// Evaluation harness (eval/ at the repo root), compiled only for tests
+#[cfg(test)]
+#[path = "../../eval/parsing.rs"]
+mod eval_parsing;

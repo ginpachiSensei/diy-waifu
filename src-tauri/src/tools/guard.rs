@@ -114,3 +114,8 @@ mod tests {
         assert!(!is_public("fe80::1".parse().unwrap()));
     }
 }
+
+/// Evaluation harness (eval/ at the repo root), compiled only for tests
+#[cfg(test)]
+#[path = "../../../eval/ssrf.rs"]
+mod eval_ssrf;

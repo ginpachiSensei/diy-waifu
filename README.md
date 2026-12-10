@@ -146,6 +146,12 @@ If the dev app is open, the build can't overwrite `target/debug/ollama.exe`; use
 Drop a GIF in [gifs/](gifs/) and point a state at it in
 [gifs/manifest.json](gifs/manifest.json). The pet, the phone and the ESP32 all pick it up.
 
+## Evaluation
+
+[eval/](eval/README.md) holds an evaluation harness that runs the real code paths:
+memory recall@3 with the embedding model, reply-emotion and tool-call parsing, and the SSRF
+guard. Run `node eval/run.cjs` (add `--live` for memory recall, which needs Ollama).
+
 ## Limitations
 
 - The macOS/Linux paths (Ollama runner location, whisper from PATH, Piper builds) are written but only checked by CI compiling them, not run. Screen awareness is Windows-only (stubs elsewhere). On Linux the global hotkey needs X11.

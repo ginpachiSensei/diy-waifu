@@ -557,3 +557,8 @@ mod tests {
         assert!(parse_facts(r#"{"facts": []}"#).is_empty());
     }
 }
+
+/// Evaluation harness (eval/ at the repo root), compiled only for tests
+#[cfg(test)]
+#[path = "../../eval/memory_recall.rs"]
+mod eval_memory_recall;
